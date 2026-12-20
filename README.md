@@ -1,5 +1,8 @@
 # Rotating-the-Gaming-Object
 
+## NAME: Moniga A
+## REG NO : 212225040257
+
 ## Aim:
 To develop a 3D application for rotating the gaming objects in unity.
 ## Algorithm:
@@ -37,7 +40,29 @@ To add our C# Script file to our selected object, click on the C# Script file an
 Stop
 
 ## Program:
+```csharp
+using UnityEngine;
+
+public class RotateObject : MonoBehaviour
+{
+     public float speed = 50f;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        transform.Rotate(1, speed * Time.deltaTime,0);
+    }
+}
+```
 
 ## Output:
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 221424" src="https://github.com/user-attachments/assets/141f2dab-c5ac-4f1d-86f4-2aa3d426d874" />
 
 ## Result:
+
+Hence, to develop a 3D application for rotating the gaming objects in unity is executed successfully.
